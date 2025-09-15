@@ -1,4 +1,4 @@
-cities = ["Gent", "Sint-Niklaas", "Aalst", "Kortrik", "Brugge"]
+cities = ["Gent", "Sint-Niklaas", "Aalst", "Kortrik", "Brugge", "Antwerpen", "Oostende"]
 
 print(cities)
 
