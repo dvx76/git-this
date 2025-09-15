@@ -1,5 +1,5 @@
-- [ ] Add a bunch of files
-- [ ] Add a bunch of branches
-- [ ] Setup FF-Merge scenario
-- [ ] Setup 3W-Merge scenario
+- [X] Add a bunch of files
+- [X] Add a bunch of branches
+- [X] Setup FF-Merge scenario
+- [X] Setup 3W-Merge scenario
 - [ ] Setup Merge-Conflict scenario
