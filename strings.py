@@ -10,3 +10,9 @@ print(greeting[0:5])
 print(greeting[7:])
 
 print(greeting.upper())
+
+words = greeting.split(", ")
+print(words)
+
+joined = "-".join(words)
+print(joined)
